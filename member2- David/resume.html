@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>David Mochache - Resume</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <style>
+       
+        .resume-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 10px;
+        }
+        
+        .resume-header {
+            text-align: center;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .resume-header h1 {
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        
+        .resume-contact {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 10px;
+        }
+        
+        .resume-section {
+            margin-bottom: 30px;
+        }
+        
+        .resume-section h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+        
+        .resume-item {
+            margin-bottom: 20px;
+        }
+        
+        .resume-item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            margin-bottom: 5px;
+        }
+        
+        .resume-item-title {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        
+        .resume-item-subtitle {
+            color: #3498db;
+            font-weight: 600;
+        }
+        
+        .resume-item-date {
+            color: #666;
+            font-style: italic;
+        }
+        
+        .resume-skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        
+        .resume-skill-category {
+            background: #f8f9fa;
+            padding: 15px;
+            border-left: 4px solid #3498db;
+            border-radius: 4px;
+        }
+        
+        .resume-skill-category h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        
+        .print-button {
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        .print-button button {
+            background: #3498db;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+        
+        .print-button button:hover {
+            background: #2980b9;
+        }
+        
+        @media print {
+            .print-button, nav, .back-to-hub {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>David Mochache</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="projects.html">My Projects</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="resume.html">Resume</a></li>
+            </ul>
+        </nav>
+        <p style="margin-top: 1rem;"><a href="../index.html" style="color: #ffd700;">← Back to Team Hub</a></p>
+    </header>
+
+    <main>
+        <div class="resume-container">
+            <div class="resume-header">
+                <h1>DAVID MOCHACHE</h1>
+                <p>Web Development Student | Front-end Enthusiast</p>
+                <div class="resume-contact">
+                    <span>📧 quavidmochache@gmail.com</span>
+                    <span>📱 +254 117 449755</span>
+                    <span>📍 Nairobi, Kenya</span>
+                </div>
+                <p><strong>Reg No:</strong> CIT-221-117/2024 | <strong>University:</strong> Multimedia University of Kenya</p>
+            </div>
+
+            <div class="resume-section">
+                <h2>PROFESSIONAL SUMMARY</h2>
+                <p>Motivated and detail-oriented IT student specializing in Multimedia at Multimedia University of Kenya. Passionate about web development with a strong foundation in HTML, CSS, and JavaScript. Eager to apply academic knowledge to real-world projects and continue learning in a professional environment. Committed to creating accessible, responsive, and user-friendly websites.</p>
+            </div>
+
+            <div class="resume-section">
+                <h2>EDUCATION</h2>
+                <div class="resume-item">
+                    <div class="resume-item-header">
+                        <span class="resume-item-title">Bachelor of Science in Information Technology (Multimedia)</span>
+                        <span class="resume-item-date">2023 - Present</span>
+                    </div>
+                    <div class="resume-item-subtitle">Multimedia University of Kenya</div>
+                    <ul>
+                        <li>Second Year Student (Year 2 of 4)</li>
+                        <li>Relevant Coursework: Web Design, UI/UX Principles, Digital Graphics, Multimedia Programming, Information Architecture</li>
+                        <li>Current GPA: 3.6/4.0</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="resume-section">
+                <h2>SKILLS</h2>
+                <div class="resume-skills-grid">
+                    <div class="resume-skill-category">
+                        <h3>Front-end Development</h3>
+                        <ul>
+                            <li>HTML5 & Semantic HTML</li>
+                            <li>CSS3 & Flexbox/Grid</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>Responsive Design</li>
+                            <li>Bootstrap Basics</li>
+                        </ul>
+                    </div>
+                    <div class="resume-skill-category">
+                        <h3>Tools & Technologies</h3>
+                        <ul>
+                            <li>Git & GitHub</li>
+                            <li>VS Code</li>
+                            <li>Chrome DevTools</li>
+                            <li>Figma Basics</li>
+                            <li>npm Basics</li>
+                        </ul>
+                    </div>
+                    <div class="resume-skill-category">
+                        <h3>Design & Multimedia</h3>
+                        <ul>
+                            <li>UI/UX Principles</li>
+                            <li>Wireframing</li>
+                            <li>Basic Graphic Design</li>
+                            <li>Web Accessibility</li>
+                        </ul>
+                    </div>
+                    <div class="resume-skill-category">
+                        <h3>Soft Skills</h3>
+                        <ul>
+                            <li>Problem Solving</li>
+                            <li>Team Collaboration</li>
+                            <li>Time Management</li>
+                            <li>Communication</li>
+                            <li>Adaptability</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="resume-section">
+                <h2>PROJECTS</h2>
+                
+                <div class="resume-item">
+                    <div class="resume-item-header">
+                        <span class="resume-item-title">Eco-Friendly Product Website</span>
+                        <span class="resume-item-date">2025</span>
+                    </div>
+                    <ul>
+                        <li>Built a responsive product website using HTML5, CSS3 Flexbox, and JavaScript</li>
+                        <li>Implemented shopping cart functionality with LocalStorage</li>
+                        <li>Created mobile-first design ensuring usability across all devices</li>
+                        <li>Technologies: HTML, CSS, JavaScript, LocalStorage</li>
+                    </ul>
+                </div>
+
+                <div class="resume-item">
+                    <div class="resume-item-header">
+                        <span class="resume-item-title">Local Restaurant Booking System</span>
+                        <span class="resume-item-date">2025</span>
+                    </div>
+                    <ul>
+                        <li>Developed an online reservation system with HTML5 forms and JavaScript validation</li>
+                        <li>Used CSS Grid for modern, responsive layout</li>
+                        <li>Created interactive date picker and real-time table availability display</li>
+                        <li>Technologies: HTML, CSS, JavaScript</li>
+                    </ul>
+                </div>
+
+                <div class="resume-item">
+                    <div class="resume-item-header">
+                        <span class="resume-item-title">Community Weather App</span>
+                        <span class="resume-item-date">2024</span>
+                    </div>
+                    <ul>
+                        <li>Built a weather application integrating OpenWeatherMap API</li>
+                        <li>Implemented geolocation for local weather and search by city</li>
+                        <li>Created CSS animations for dynamic weather effects</li>
+                        <li>Technologies: HTML, CSS, JavaScript, REST API</li>
+                    </ul>
+                </div>
+
+                <div class="resume-item">
+                    <div class="resume-item-header">
+                        <span class="resume-item-title">University Library Management System</span>
+                        <span class="resume-item-date">2024</span>
+                    </div>
+                    <ul>
+                        <li>Collaborated in a team of 4 to create a book management interface</li>
+                        <li>Implemented book search, check-in/check-out functionality</li>
+                        <li>Used LocalStorage for data persistence</li>
+                        <li>Technologies: HTML, CSS, JavaScript, Git</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="resume-section">
+                <h2>EXPERIENCE</h2>
+                
+                <div class="resume-item">
+                    <div class="resume-item-header">
+                        <span class="resume-item-title">Freelance Web Developer</span>
+                        <span class="resume-item-date">2024 - Present</span>
+                    </div>
+                    <div class="resume-item-subtitle">Self-Employed</div>
+                    <ul>
+                        <li>Built responsive websites for 3 local small businesses</li>
+                        <li>Provided ongoing maintenance and updates for client sites</li>
+                        <li>Communicated directly with clients to understand requirements and deliver solutions</li>
+                    </ul>
+                </div>
+
+                <div class="resume-item">
+                    <div class="resume-item-header">
+                        <span class="resume-item-title">Web Development Intern</span>
+                        <span class="resume-item-date">2023 - 2024</span>
+                    </div>
+                    <div class="resume-item-subtitle">Tech Startup Kenya</div>
+                    <ul>
+                        <li>Assisted in building and maintaining landing pages for company clients</li>
+                        <li>Fixed bugs and improved website performance</li>
+                        <li>Learned version control with Git in a team environment</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="resume-section">
+                <h2>CERTIFICATIONS & TRAINING</h2>
+                <ul>
+                    <li>freeCodeCamp Responsive Web Design (In Progress)</li>
+                    <li>Google UX Design Certificate (Started 2025)</li>
+                    <li>University Web Development Workshop - 2024</li>
+                    <li>Git & GitHub Basics - Online Course (2024)</li>
+                </ul>
+            </div>
+
+            <div class="resume-section">
+                <h2>LANGUAGES</h2>
+                <ul>
+                    <li><strong>English:</strong> Fluent (Professional)</li>
+                    <li><strong>Swahili:</strong> Native</li>
+                </ul>
+            </div>
+
+            <div class="resume-section">
+                <h2>INTERESTS & ACTIVITIES</h2>
+                <ul>
+                    <li>Participating in university coding club</li>
+                    <li>Contributing to open source projects</li>
+                    <li>Attending local tech meetups and workshops</li>
+                    <li>Reading tech blogs and staying updated with industry trends</li>
+                </ul>
+            </div>
+
+            <div class="print-button">
+                <button onclick="window.print()">🖨️ Print / Save as PDF</button>
+            </div>
+        </div>
+
+        <p><a href="#top" class="back-to-top">Back to Top ↑</a></p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 David Mochache. All rights reserved.</p>
+        <p>Contact: quavidmochache@gmail.com | Phone: +254 117 449755</p>
+    </footer>
+    
+    <script src="./js/script.js"></script>
+</body>
+</html>
